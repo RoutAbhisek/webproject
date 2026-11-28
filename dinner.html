@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Food Card</title>
+
+    <style>
+      * {
+        margin: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        padding: 30px;
+        text-align: center;
+        background-color: rgb(110, 94, 135);
+      }
+
+      nav {
+        width: 100%;
+        height: 75px;
+        background-color: white;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 30px;
+        border-radius: 15px;
+        margin-bottom: 30px;
+      }
+
+      .logo {
+        color: orangered;
+        font-size: 28px;
+      }
+
+      .links {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+      }
+
+      .links a {
+        text-decoration: none;
+        color: black;
+        font-size: 18px;
+        font-weight: bold;
+      }
+
+      .links a:hover {
+        color: orangered;
+      }
+
+      nav button {
+        background-color: orangered;
+        color: white;
+        border: none;
+        padding: 12px 22px;
+        border-radius: 20px;
+        font-size: 16px;
+        cursor: pointer;
+      }
+
+      section {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+      }
+
+      .header {
+        width: 250px;
+        height: 320px;
+        padding: 15px;
+        border: 2px solid black;
+        border-radius: 20px;
+        background-color: white;
+      }
+
+      .header img {
+        width: 100%;
+        height: 170px;
+        object-fit: cover;
+        border-radius: 15px;
+      }
+
+      h2,
+      h3,
+      h4 {
+        margin-top: 10px;
+      }
+
+      @media (max-width: 600px) {
+        body {
+          padding: 10px;
+        }
+
+        nav {
+          height: auto;
+          padding: 15px;
+          flex-wrap: wrap;
+          gap: 15px;
+        }
+
+        .links {
+          gap: 12px;
+          flex-wrap: wrap;
+        }
+
+        .links a {
+          font-size: 14px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <nav>
+      <h1 class="logo">Swiggy 🍔</h1>
+
+      <div class="links">
+        <a href="home.html">Home </a>
+        <a href="breakfast.html">Breakfast</a>
+        <a href="lunch.html">Lunch</a>
+        <a href="dinner.html">Dinner</a>
+        <a href="dessert.html">Desert</a>
+        <button>Login</button>
+      </div>
+    </nav>
+
+    <section>
+      <div class="header">
+        <img
+          src="https://media.istockphoto.com/id/1168659055/photo/various-indian-dishes-featuring-rogan-josh-chicken-tikka-masala-biryani-tandoori-chicken.jpg?s=612x612&w=0&k=20&c=UQHwCReZcVv4gYf7JOz0unQbDKkvmIHf4cjih-EkSLY="
+        />
+        <h2>Thali</h2>
+        <h3>₹120.00</h3>
+        <h4>4.5</h4>
+      </div>
+
+      <div class="header">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxALfR5SA_S-qLK-Gu5d6faQwE1vWyeCskU2mR7NJdoZdmLSsn8OzXbBVV&s=10"
+        />
+        <h2>Non Veg Thali</h2>
+        <h3>₹120.00</h3>
+        <h4>4.5</h4>
+      </div>
+
+      <div class="header">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLwOpEZ6qFZCVY064ds-Rop9bKXugD5FxsUtQCjJJMLSmr7QHOWlh2BC-1&s=10"
+        />
+        <h2>Veg Thali</h2>
+        <h3>₹120.00</h3>
+        <h4>4.5</h4>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="header">
+        <img
+          src="https://media.istockphoto.com/id/868408746/photo/assorted-indian-dish.jpg?s=612x612&w=0&k=20&c=XLsAk571Z2kEe_x6TnXWSzsG95-2agp-TcYswQrKHuo="
+        />
+        <h2>Biryani</h2>
+        <h3>₹120.00</h3>
+        <h4>4.5</h4>
+      </div>
+
+      <div class="header">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUtgXYi3-QMRXaBAuGNLT8SzZcXp2N-gis1EbYjqG0DkVEeG_E0sk7jPzk&s=10"
+        />
+        <h2>Chicken Biryani</h2>
+        <h3>₹120.00</h3>
+        <h4>4.5</h4>
+      </div>
+
+      <div class="header">
+        <img src="https://i.ytimg.com/vi/Do7ZdUodDdw/maxresdefault.jpg" />
+        <h2>Veg Biriani</h2>
+        <h3>₹120.00</h3>
+        <h4>4.5</h4>
+      </div>
+
+      <div class="header">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSX_BVoeFIMkbangcyMB1mJwoKGB_ePLaXxzvscpmIhGqNsV0IW-bsPvnw&s=10"
+        />
+        <h2>Ruti and Subji</h2>
+        <h3>₹120.00</h3>
+        <h4>4.5</h4>
+      </div>
+
+      <div class="header">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEWijlHQLK8ArAi6UVAfTy3gN_a3WuS1v_-2Q1sEdX7VV88GoEWjLHYBI&s=10"
+        />
+        <h2>Chicken Biryani</h2>
+        <h3>₹120.00</h3>
+        <h4>4.5</h4>
+      </div>
+
+      <div class="header">
+        <img
+          src="https://img.magnific.com/free-photo/gourmet-bowl-with-healthy-rice-meat-vegetables-generated-by-ai_188544-14076.jpg?semt=ais_hybrid&w=740&q=80"
+        />
+        <h2>.........</h2>
+        <h3>₹120.00</h3>
+        <h4>4.5</h4>
+      </div>
+
+      <div class="header">
+        <img
+          src="https://img.magnific.com/free-photo/drinks-glasses-new-year-eve-celebration_23-2150901946.jpg?semt=ais_hybrid&w=740&q=80"
+        />
+        <h2>Chicken Biryani</h2>
+        <h3>₹120.00</h3>
+        <h4>4.5</h4>
+      </div>
+
+      <div class="header">
+        <img
+          src="https://static.vecteezy.com/system/resources/thumbnails/067/067/719/small/chicken-biryani-served-hot-with-herbs-in-top-foodgraphy-photo.jpg"
+        />
+        <h2>Chicken Biryani</h2>
+        <h3>₹120.00</h3>
+        <h4>4.5</h4>
+      </div>
+    </section>
+  </body>
+</html>

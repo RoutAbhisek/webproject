@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Food Card</title>
+
+    <style>
+      * {
+        margin: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        padding: 30px;
+        text-align: center;
+        background-color: pink;
+      }
+
+      nav {
+        width: 100%;
+        height: 75px;
+        background-color: white;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 30px;
+        border-radius: 15px;
+        margin-bottom: 30px;
+      }
+
+      .logo {
+        color: orangered;
+        font-size: 28px;
+      }
+
+      .links {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+      }
+
+      .links a {
+        text-decoration: none;
+        color: black;
+        font-size: 18px;
+        font-weight: bold;
+      }
+
+      .links a:hover {
+        color: orangered;
+      }
+
+      nav button {
+        background-color: orangered;
+        color: white;
+        border: none;
+        padding: 12px 22px;
+        border-radius: 20px;
+        font-size: 16px;
+        cursor: pointer;
+      }
+
+      section {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+      }
+
+      .header {
+        width: 250px;
+        height: 320px;
+        padding: 15px;
+        border: 2px solid black;
+        border-radius: 20px;
+        background-color: white;
+      }
+
+      .header img {
+        width: 100%;
+        height: 170px;
+        object-fit: cover;
+        border-radius: 15px;
+      }
+
+      h2,
+      h3,
+      h4 {
+        margin-top: 10px;
+      }
+
+      @media (max-width: 600px) {
+        body {
+          padding: 10px;
+        }
+
+        nav {
+          height: auto;
+          padding: 15px;
+          flex-wrap: wrap;
+          gap: 15px;
+        }
+
+        .links {
+          gap: 12px;
+          flex-wrap: wrap;
+        }
+
+        .links a {
+          font-size: 14px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <nav>
+      <h1 class="logo">Swiggy 🍔</h1>
+
+      <div class="links">
+        <a href="home.html">Home </a>
+        <a href="breakfast.html">Breakfast</a>
+        <a href="lunch.html">Lunch</a>
+        <a href="dinner.html">Dinner</a>
+        <a href="dessert.html">Desert</a>
+        <button>Login</button>
+      </div>
+    </nav>
+
+    <section>
+      <div class="header">
+        <img
+          src="https://media.istockphoto.com/id/533645537/photo/breakfast-with-bacon-eggs-pancakes-and-toast.jpg?s=612x612&w=0&k=20&c=TumrEwImmLi4TIVeirgynvTpHhyvt9LeiDXLci45NWg="
+        />
+        <h2>PanCake</h2>
+        <h3>₹120.00</h3>
+        <h4>4.5</h4>
+      </div>
+
+      <div class="header">
+        <img
+          src="https://thumbs.dreamstime.com/b/south-indian-breakfast-idli-dosa-vada-chutney-sambhar-coconut-sambar-banana-leaf-tea-time-snack-171494128.jpg"
+        />
+        <h2>Dosa</h2>
+        <h3>₹70.00</h3>
+        <h4>4.5</h4>
+      </div>
+
+      <div class="header">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGSwZ2GcHOiksOeUZ6ch7zpyeCnnIE7hB6ofmCOLgl7GWeGVt6kWtyHHx8&s=10"
+        />
+        <h2>Idli</h2>
+        <h3>₹50.00</h3>
+        <h4>4.5</h4>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="header">
+        <img
+          src="https://www.indianhealthyrecipes.com/wp-content/uploads/2021/11/poha.jpg"
+        />
+        <h2>Poha</h2>
+        <h3>₹40.00</h3>
+        <h4>4.5</h4>
+      </div>
+
+      <div class="header">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoT9ZRK3ExTA0pNmURjbBr3aIuONa7rf-JmQuyAgSXSg&s"
+        />
+        <h2>Maggie</h2>
+        <h3>₹65.00</h3>
+        <h4>4.5</h4>
+      </div>
+
+      <div class="header">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1envYwoJ-_d5GsH0jUztfXhjDnlXVOKGA1aVOOTJZ-hTLoPN0"
+        />
+        <h2>Puri and subji</h2>
+        <h3>₹40.00</h3>
+        <h4>4.5</h4>
+      </div>
+
+      <div class="header">
+        <img
+          src="https://fitandflex.in/cdn/shop/articles/istockphoto-1609529234-612x612_1445x.jpg?v=1719221836"
+        />
+        <h2>Fruits</h2>
+        <h3>₹120.00</h3>
+        <h4>4.5</h4>
+      </div>
+
+      <div class="header">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIgdao8Q12lJdlJm2JORZeOLW8F-91EkJ84qd0N5IB1A&s"
+        />
+        <h2>Pasta</h2>
+        <h3>₹100.00</h3>
+        <h4>4.5</h4>
+      </div>
+
+      <div class="header">
+        <img
+          src="https://media.istockphoto.com/id/155376375/photo/fruit-juice.jpg?s=612x612&w=0&k=20&c=DHpot0a67oN-8lSW0CMI7Y4vLM-TlMBBqA7c5kCfrNo="
+        />
+        <h2>Juice</h2>
+        <h3>₹120.00</h3>
+        <h4>4.5</h4>
+      </div>
+
+      <div class="header">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr66caofe9q6TaYKhq-XZqzUj0bv4yi8mP9K1NF26hkw&s"
+        />
+        <h2>bread and butter</h2>
+        <h3>₹80.00</h3>
+        <h4>4.5</h4>
+      </div>
+
+      <div class="header">
+        <img
+          src="https://www.freee-foods.co.uk/wp-content/uploads/2021/05/FR042_American-Style-Pancakes-1080.jpg"
+        />
+        <h2>PanCake</h2>
+        <h3>₹120.00</h3>
+        <h4>4.5</h4>
+      </div>
+    </section>
+  </body>
+</html>
